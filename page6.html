@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A Special Moment ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff1493,#ff6b81,#ffb6c1);
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.box{
+background:rgba(255,255,255,0.2);
+padding:35px;
+border-radius:25px;
+width:80%;
+max-width:600px;
+box-shadow:0 0 30px pink;
+}
+
+h1{
+font-size:40px;
+}
+
+p{
+font-size:20px;
+line-height:1.6;
+}
+
+button{
+padding:15px 30px;
+margin:10px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff1744;
+color:white;
+}
+
+.smile{
+background:white;
+color:#ff1493;
+}
+
+.heart{
+position:absolute;
+animation:float 7s linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+}
+to{
+transform:translateY(-100px);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="box">
+
+<h1>❤️ Aadhya ❤️</h1>
+
+<p>
+I wanted to create something small but special for you.
+</p>
+
+<p>
+You are a wonderful person, and I hope this little surprise made you smile.
+</p>
+
+<p>
+I would love to know you better and share more happy moments together.
+</p>
+
+<h2>
+Would you like to continue this journey? 🌸
+</h2>
+
+
+<button class="yes" onclick="next()">
+Yes ❤️
+</button>
+
+
+<button class="smile" onclick="smile()">
+You made me smile 😊
+</button>
+
+
+</div>
+
+
+<script>
+
+function next(){
+window.location="page7.html";
+}
+
+
+function smile(){
+alert("That makes Anish happy 😊❤️");
+}
+
+
+function hearts(){
+
+let h=document.createElement("div");
+
+h.innerHTML="💖";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize="25px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},7000);
+
+}
+
+setInterval(hearts,400);
+
+
+</script>
+
+
+</body>
+</html>

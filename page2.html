@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Challenge ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+height:100vh;
+background:linear-gradient(135deg,#ff69b4,#ff1493,#ff4d6d);
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+font-size:40px;
+text-shadow:0 0 20px white;
+}
+
+p{
+font-size:22px;
+margin:20px;
+}
+
+input{
+padding:12px;
+font-size:18px;
+border:none;
+border-radius:10px;
+text-align:center;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff1493;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-100px);
+opacity:1;
+}
+}
+</style>
+</head>
+
+<body>
+
+<h1>💖 First Challenge 💖</h1>
+
+<p>
+Complete this challenge to continue.
+</p>
+
+<p><b>What color is love?</b></p>
+
+<input id="answer" placeholder="Type your answer">
+
+<button onclick="checkAnswer()">Continue ❤️</button>
+
+<script>
+function checkAnswer(){
+let ans=document.getElementById("answer").value.toLowerCase();
+
+if(ans=="red" || ans=="pink"){
+window.location.href="page3.html";
+}else{
+alert("💕 Nice try! Hint: Think of roses and hearts.");
+}
+}
+
+function hearts(){
+let h=document.createElement("div");
+h.innerHTML="💖";
+h.className="heart";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*20)+"px";
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},8000);
+}
+
+setInterval(hearts,300);
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aadhya's Birthday Challenge 💖</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#ff1493,#ff4d6d);
+font-family:Arial;
+color:white;
+text-align:center;
+}
+
+.box{
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 20px pink;
+}
+
+input{
+padding:12px;
+border-radius:20px;
+border:none;
+text-align:center;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:white;
+color:#ff1493;
+font-size:18px;
+}
+
+.heart{
+position:absolute;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fall{
+from{
+transform:translateY(-100px);
+}
+to{
+transform:translateY(100vh);
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>🌸 Aadhya's Birthday Journey 🌸</h1>
+
+<p>
+Before the surprise, solve this small challenge ❤️
+</p>
+
+<h2>Which colour represents love?</h2>
+
+<input id="answer" placeholder="Your answer">
+
+<br>
+
+<button onclick="check()">Continue 💖</button>
+
+</div>
+
+
+<script>
+
+function check(){
+
+let a=document.getElementById("answer").value.toLowerCase();
+
+if(a=="pink" || a=="red"){
+window.location="page3.html";
+}
+
+else{
+alert("Try again ❤️ Hint: Anish's favourite theme colour");
+}
+
+}
+
+
+function hearts(){
+
+let h=document.createElement("div");
+
+h.innerHTML="❤️";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize="25px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},6000);
+
+}
+
+setInterval(hearts,400);
+
+</script>
+
+
+</body>
+</html>

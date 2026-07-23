@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sweet Words For Aadhya 💖</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#ff0066,#ff99cc,#ff3366);
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+font-size:40px;
+text-shadow:0 0 20px white;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.card{
+
+background:rgba(255,255,255,0.2);
+padding:20px;
+border-radius:20px;
+width:250px;
+box-shadow:0 0 20px pink;
+animation:shine 3s infinite alternate;
+
+}
+
+
+@keyframes shine{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-10px);
+}
+
+}
+
+
+button{
+
+margin-top:30px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff1493;
+font-size:18px;
+
+}
+
+
+.heart{
+
+position:absolute;
+animation:fall 7s linear infinite;
+
+}
+
+
+@keyframes fall{
+
+from{
+transform:translateY(100vh);
+}
+
+to{
+transform:translateY(-100px);
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h1>💖 Little Things To Make You Smile 💖</h1>
+
+
+<div class="container">
+
+
+<div class="card">
+🌸 Are you a star?
+Because your smile makes everything brighter.
+</div>
+
+
+<div class="card">
+💫 If happiness had a face,
+I think it would look like your smile.
+</div>
+
+
+<div class="card">
+🌹 I don't need a perfect day,
+a small moment of happiness is enough.
+</div>
+
+
+<div class="card">
+✨ You are like a beautiful song,
+you make ordinary moments special.
+</div>
+
+
+</div>
+
+
+
+<button onclick="next()">
+One More Surprise ❤️
+</button>
+
+
+
+<script>
+
+function next(){
+
+window.location="page6.html";
+
+}
+
+
+function hearts(){
+
+let h=document.createElement("div");
+
+h.innerHTML="❤️";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize="25px";
+
+document.body.appendChild(h);
+
+
+setTimeout(()=>{
+
+h.remove();
+
+},7000);
+
+}
+
+
+setInterval(hearts,400);
+
+
+</script>
+
+
+</body>
+</html>

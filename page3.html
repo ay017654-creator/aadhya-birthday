@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Aadhya 🎂</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#ff69b4,#ff0000);
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+font-size:45px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px white;
+}
+to{
+text-shadow:0 0 40px yellow;
+}
+}
+
+.card{
+background:rgba(255,255,255,0.2);
+padding:30px;
+border-radius:25px;
+box-shadow:0 0 30px pink;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff1493;
+font-size:20px;
+cursor:pointer;
+}
+
+.balloon{
+position:absolute;
+bottom:-100px;
+font-size:50px;
+animation:up 8s linear infinite;
+}
+
+@keyframes up{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-120vh);
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+<h1>
+🎂 Happy Birthday Aadhya 🎂
+</h1>
+
+
+<p>
+🌸 Wishing you endless happiness, beautiful smiles,
+and a year full of amazing moments. 🌸
+</p>
+
+
+<p>
+This little surprise was created by Anish ❤️
+</p>
+
+
+<button onclick="next()">
+Open My Message 💌
+</button>
+
+
+</div>
+
+
+
+<script>
+
+function next(){
+
+window.location="page4.html";
+
+}
+
+
+function balloons(){
+
+let b=document.createElement("div");
+
+b.innerHTML="🎈";
+
+b.className="balloon";
+
+b.style.left=Math.random()*100+"%";
+
+document.body.appendChild(b);
+
+
+setTimeout(()=>{
+
+b.remove();
+
+},8000);
+
+
+}
+
+
+setInterval(balloons,500);
+
+
+</script>
+
+
+</body>
+</html>

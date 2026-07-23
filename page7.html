@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Aadhya ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff0055,#ff69b4,#ffb6c1);
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.box{
+background:rgba(255,255,255,0.2);
+padding:35px;
+border-radius:30px;
+width:80%;
+max-width:600px;
+box-shadow:0 0 40px white;
+}
+
+h1{
+font-size:45px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px white;
+}
+to{
+text-shadow:0 0 40px yellow;
+}
+}
+
+p{
+font-size:22px;
+line-height:1.6;
+}
+
+.heart{
+position:absolute;
+font-size:30px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-100px);
+}
+
+100%{
+transform:translateY(100vh);
+}
+
+}
+
+button{
+
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff1493;
+font-size:20px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="box">
+
+<h1>
+🎂 Happy Birthday Aadhya 🎂
+</h1>
+
+
+<p>
+🌸 I hope your day is filled with happiness, laughter and beautiful memories. 🌸
+</p>
+
+
+<p>
+Thank you for completing this little journey.
+I made this website just to bring a smile to your face. ❤️
+</p>
+
+
+<p>
+May your dreams come true and your life always be full of happiness.
+</p>
+
+
+<h2>
+— From Anish ❤️
+</h2>
+
+
+<button onclick="celebrate()">
+Celebrate 🎉
+</button>
+
+
+</div>
+
+
+
+<script>
+
+function celebrate(){
+
+alert("Happy Birthday Aadhya! 🎂❤️");
+
+}
+
+
+function hearts(){
+
+let h=document.createElement("div");
+
+h.innerHTML=Math.random()>0.5?"❤️":"🌸";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(h);
+
+
+setTimeout(()=>{
+
+h.remove();
+
+},5000);
+
+
+}
+
+setInterval(hearts,300);
+
+
+</script>
+
+
+</body>
+</html>
